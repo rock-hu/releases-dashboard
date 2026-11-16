@@ -14,6 +14,7 @@
 |Suppress request logging from proxy|20231018|[Suppress request logging from proxy](./Suppress request logging from proxy-20231018.md)|
 |Rename FunctionNamespace's namespace to name|20230706|[Rename FunctionNamespace's namespace to name](./Rename FunctionNamespace's namespace to name-20230706.md)|
 |Always drain body to ensure proper connection pool usage|20260227|[Always drain body to ensure proper connection pool usage](./Always drain body to ensure proper connection pool usage-20260227.md)|
+|Authenticate namespace provider routes|20261115|[Authenticate namespace provider routes](./Authenticate namespace provider routes-20261115.md)|
 |Pass HEAD through to healthz handler|20260513|[Pass HEAD through to healthz handler](./Pass HEAD through to healthz handler-20260513.md)|
 |Update Go version to 1.23 and go.mod|20250127|[Update Go version to 1.23 and go.mod](./Update Go version to 1.23 and go.mod-20250127.md)|
 |Add system event types from event-worker|20231216|[Add system event types from event-worker](./Add system event types from event-worker-20231216.md)|
