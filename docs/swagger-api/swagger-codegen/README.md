@@ -18,6 +18,7 @@
 |v3.0.74|20251006|[v3.0.74](./v3.0.74-20251006.md)|
 |v3.0.85|20261104|[v3.0.85](./v3.0.85-20261104.md)|
 |Swagger Codegen 3.0.66 has been released!|20241221|[Swagger Codegen 3.0.66 has been released!](./Swagger Codegen 3.0.66 has been released!-20241221.md)|
+|v3.0.86|20261123|[v3.0.86](./v3.0.86-20261123.md)|
 |Swagger Codegen 3.0.57 has been released!|20240528|[Swagger Codegen 3.0.57 has been released!](./Swagger Codegen 3.0.57 has been released!-20240528.md)|
 |Swagger Codegen 3.0.56 has been released!|20240510|[Swagger Codegen 3.0.56 has been released!](./Swagger Codegen 3.0.56 has been released!-20240510.md)|
 |Swagger Codegen 2.4.41 has been released! REPLACES 2.4.40|20240422|[Swagger Codegen 2.4.41 has been released! REPLACES 2.4.40](./Swagger Codegen 2.4.41 has been released! REPLACES 2.4.40-20240422.md)|
@@ -34,6 +35,7 @@
 |Swagger Codegen 2.4.44 has been released!|20241218|[Swagger Codegen 2.4.44 has been released!](./Swagger Codegen 2.4.44 has been released!-20241218.md)|
 |Swagger Codegen 3.0.68 has been released!|20250305|[Swagger Codegen 3.0.68 has been released!](./Swagger Codegen 3.0.68 has been released!-20250305.md)|
 |Swagger Codegen 2.4.39 has been released! REPLACES 2.4.38|20240102|[Swagger Codegen 2.4.39 has been released! REPLACES 2.4.38](./Swagger Codegen 2.4.39 has been released! REPLACES 2.4.38-20240102.md)|
+|Swagger Codegen 2.4.54 released!|20261123|[Swagger Codegen 2.4.54 released!](./Swagger Codegen 2.4.54 released!-20261123.md)|
 |Swagger Codegen v3.0.79|20260422|[Swagger Codegen v3.0.79](./Swagger Codegen v3.0.79-20260422.md)|
 |Swagger Codegen 2.4.47 released!|20250916|[Swagger Codegen 2.4.47 released!](./Swagger Codegen 2.4.47 released!-20250916.md)|
 |Swagger Codegen 2.4.53 released!|20261022|[Swagger Codegen 2.4.53 released!](./Swagger Codegen 2.4.53 released!-20261022.md)|

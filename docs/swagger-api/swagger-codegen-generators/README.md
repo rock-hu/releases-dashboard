@@ -4,6 +4,7 @@
 |version|release date|changes|
 |---|---|---|
 |Swagger Codegen Generators v1.0.47|20240214|[Swagger Codegen Generators v1.0.47](./Swagger Codegen Generators v1.0.47-20240214.md)|
+|Swagger Codegen Generators v1.0.63|20261124|[Swagger Codegen Generators v1.0.63](./Swagger Codegen Generators v1.0.63-20261124.md)|
 |Swagger Codegen Generators v1.0.41|20230523|[Swagger Codegen Generators v1.0.41](./Swagger Codegen Generators v1.0.41-20230523.md)|
 |Swagger Codegen Generators v1.0.56|20250128|[Swagger Codegen Generators v1.0.56](./Swagger Codegen Generators v1.0.56-20250128.md)|
 |Swagger Codegen Generators v1.0.55|20241218|[Swagger Codegen Generators v1.0.55](./Swagger Codegen Generators v1.0.55-20241218.md)|

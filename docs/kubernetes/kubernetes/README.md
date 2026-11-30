@@ -28,6 +28,7 @@
 |Kubernetes v1.31.7|20250312|[Kubernetes v1.31.7](./Kubernetes v1.31.7-20250312.md)|
 |v1.35.10|20261028|[v1.35.10](./v1.35.10-20261028.md)|
 |Kubernetes v1.33.0-rc.0|20250409|[Kubernetes v1.33.0-rc.0](./Kubernetes v1.33.0-rc.0-20250409.md)|
+|v1.37.3|20261125|[v1.37.3](./v1.37.3-20261125.md)|
 |v1.36.5|20260923|[v1.36.5](./v1.36.5-20260923.md)|
 |Kubernetes v1.32.9|20250910|[Kubernetes v1.32.9](./Kubernetes v1.32.9-20250910.md)|
 |Kubernetes v1.34.0-alpha.1|20250616|[Kubernetes v1.34.0-alpha.1](./Kubernetes v1.34.0-alpha.1-20250616.md)|
@@ -91,6 +92,7 @@
 |v1.36.4|20260820|[v1.36.4](./v1.36.4-20260820.md)|
 |v1.36.0-alpha.1|20260206|[v1.36.0-alpha.1](./v1.36.0-alpha.1-20260206.md)|
 |Kubernetes v1.34.0-alpha.2|20250626|[Kubernetes v1.34.0-alpha.2](./Kubernetes v1.34.0-alpha.2-20250626.md)|
+|v1.36.7|20261125|[v1.36.7](./v1.36.7-20261125.md)|
 |Kubernetes v1.30.14|20250618|[Kubernetes v1.30.14](./Kubernetes v1.30.14-20250618.md)|
 |Kubernetes v1.32.8|20250813|[Kubernetes v1.32.8](./Kubernetes v1.32.8-20250813.md)|
 |Kubernetes v1.32.10|20251112|[Kubernetes v1.32.10](./Kubernetes v1.32.10-20251112.md)|
@@ -130,6 +132,7 @@
 |Kubernetes v1.30.1|20240515|[Kubernetes v1.30.1](./Kubernetes v1.30.1-20240515.md)|
 |Kubernetes v1.32.0|20241212|[Kubernetes v1.32.0](./Kubernetes v1.32.0-20241212.md)|
 |Kubernetes v1.32.0-rc.1|20241204|[Kubernetes v1.32.0-rc.1](./Kubernetes v1.32.0-rc.1-20241204.md)|
+|v1.35.11|20261125|[v1.35.11](./v1.35.11-20261125.md)|
 |v1.33.12|20260512|[v1.33.12](./v1.33.12-20260512.md)|
 |v1.38.0-alpha.2|20261007|[v1.38.0-alpha.2](./v1.38.0-alpha.2-20261007.md)|
 |Kubernetes v1.30.12|20250423|[Kubernetes v1.30.12](./Kubernetes v1.30.12-20250423.md)|

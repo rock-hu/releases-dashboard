@@ -18,6 +18,7 @@
 |jackson-modules-java8-2.18.11|20260921|[jackson-modules-java8-2.18.11](./jackson-modules-java8-2.18.11-20260921.md)|
 |jackson-modules-java8-2.22.0|20260601|[jackson-modules-java8-2.22.0](./jackson-modules-java8-2.22.0-20260601.md)|
 |jackson-modules-java8-2.18.0|20240927|[jackson-modules-java8-2.18.0](./jackson-modules-java8-2.18.0-20240927.md)|
+|jackson-modules-java8-2.21.9|20261124|[jackson-modules-java8-2.21.9](./jackson-modules-java8-2.21.9-20261124.md)|
 |jackson-modules-java8-2.18.2|20241128|[jackson-modules-java8-2.18.2](./jackson-modules-java8-2.18.2-20241128.md)|
 |jackson-modules-java8-2.17.1|20240505|[jackson-modules-java8-2.17.1](./jackson-modules-java8-2.17.1-20240505.md)|
 |jackson-modules-java8-2.21.3|20260428|[jackson-modules-java8-2.21.3](./jackson-modules-java8-2.21.3-20260428.md)|

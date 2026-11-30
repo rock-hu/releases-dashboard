@@ -17,6 +17,7 @@
 |Release 5.14.0|20250430|[Release 5.14.0](./Release 5.14.0-20250430.md)|
 |Release 5.13.3|20250417|[Release 5.13.3](./Release 5.13.3-20250417.md)|
 |Release 5.15.1|20260414|[Release 5.15.1](./Release 5.15.1-20260414.md)|
+|Release 6.0.0-alpha.4|20261123|[Release 6.0.0-alpha.4](./Release 6.0.0-alpha.4-20261123.md)|
 |Release 6.0.0-alpha.3|20261116|[Release 6.0.0-alpha.3](./Release 6.0.0-alpha.3-20261116.md)|
 |Release 5.15.3|20260526|[Release 5.15.3](./Release 5.15.3-20260526.md)|
 |Release 5.13.4|20250423|[Release 5.13.4](./Release 5.13.4-20250423.md)|

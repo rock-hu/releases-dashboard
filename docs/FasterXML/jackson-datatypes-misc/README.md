@@ -3,6 +3,7 @@
 
 |version|release date|changes|
 |---|---|---|
+|jackson-datatypes-misc-parent-2.21.9|20261124|[jackson-datatypes-misc-parent-2.21.9](./jackson-datatypes-misc-parent-2.21.9-20261124.md)|
 |jackson-datatypes-misc-parent-2.21.1|20260223|[jackson-datatypes-misc-parent-2.21.1](./jackson-datatypes-misc-parent-2.21.1-20260223.md)|
 |jackson-datatypes-misc-parent-2.22.2|20260816|[jackson-datatypes-misc-parent-2.22.2](./jackson-datatypes-misc-parent-2.22.2-20260816.md)|
 |jackson-datatypes-misc-parent-3.2.4|20261018|[jackson-datatypes-misc-parent-3.2.4](./jackson-datatypes-misc-parent-3.2.4-20261018.md)|
@@ -70,6 +71,7 @@
 |jackson-datatypes-misc-parent-3.0.0-rc10|20250920|[jackson-datatypes-misc-parent-3.0.0-rc10](./jackson-datatypes-misc-parent-3.0.0-rc10-20250920.md)|
 |jackson-datatypes-misc-parent-2.17.2|20240706|[jackson-datatypes-misc-parent-2.17.2](./jackson-datatypes-misc-parent-2.17.2-20240706.md)|
 |jackson-datatypes-misc-parent-2.22.3|20260921|[jackson-datatypes-misc-parent-2.22.3](./jackson-datatypes-misc-parent-2.22.3-20260921.md)|
+|jackson-datatypes-misc-parent-3.1.9|20261124|[jackson-datatypes-misc-parent-3.1.9](./jackson-datatypes-misc-parent-3.1.9-20261124.md)|
 |jackson-datatypes-misc-parent-3.1.0|20260223|[jackson-datatypes-misc-parent-3.1.0](./jackson-datatypes-misc-parent-3.1.0-20260223.md)|
 |jackson-datatypes-misc-parent-2.18.4|20250507|[jackson-datatypes-misc-parent-2.18.4](./jackson-datatypes-misc-parent-2.18.4-20250507.md)|
 |jackson-datatypes-misc-parent-2.19.1|20250614|[jackson-datatypes-misc-parent-2.19.1](./jackson-datatypes-misc-parent-2.19.1-20250614.md)|

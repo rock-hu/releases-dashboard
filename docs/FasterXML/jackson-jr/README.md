@@ -7,6 +7,7 @@
 |jackson-jr-parent-2.23.0|20261108|[jackson-jr-parent-2.23.0](./jackson-jr-parent-2.23.0-20261108.md)|
 |jackson-jr-parent-2.21.3|20260428|[jackson-jr-parent-2.21.3](./jackson-jr-parent-2.21.3-20260428.md)|
 |jackson-jr-parent-2.21.8|20261017|[jackson-jr-parent-2.21.8](./jackson-jr-parent-2.21.8-20261017.md)|
+|jackson-jr-parent-3.1.9|20261124|[jackson-jr-parent-3.1.9](./jackson-jr-parent-3.1.9-20261124.md)|
 |jackson-jr-parent-3.1.0|20260223|[jackson-jr-parent-3.1.0](./jackson-jr-parent-3.1.0-20260223.md)|
 |jackson-jr-parent-3.1.7|20260922|[jackson-jr-parent-3.1.7](./jackson-jr-parent-3.1.7-20260922.md)|
 |jackson-jr-parent-2.16.0|20231116|[jackson-jr-parent-2.16.0](./jackson-jr-parent-2.16.0-20231116.md)|
@@ -76,6 +77,7 @@
 |jackson-jr-parent-3.0.0-rc4|20250510|[jackson-jr-parent-3.0.0-rc4](./jackson-jr-parent-3.0.0-rc4-20250510.md)|
 |jackson-jr-parent-2.17.3|20241101|[jackson-jr-parent-2.17.3](./jackson-jr-parent-2.17.3-20241101.md)|
 |jackson-jr-parent-2.15.2|20230531|[jackson-jr-parent-2.15.2](./jackson-jr-parent-2.15.2-20230531.md)|
+|jackson-jr-parent-2.21.9|20261124|[jackson-jr-parent-2.21.9](./jackson-jr-parent-2.21.9-20261124.md)|
 |jackson-jr-parent-3.0.1|20251022|[jackson-jr-parent-3.0.1](./jackson-jr-parent-3.0.1-20251022.md)|
 |jackson-jr-parent-2.18.7|20260424|[jackson-jr-parent-2.18.7](./jackson-jr-parent-2.18.7-20260424.md)|
 |jackson-jr-parent-2.18.0-rc1|20240830|[jackson-jr-parent-2.18.0-rc1](./jackson-jr-parent-2.18.0-rc1-20240830.md)|

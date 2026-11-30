@@ -14,6 +14,7 @@
 |Swagger Validator 2.1.6 released!|20250117|[Swagger Validator 2.1.6 released!](./Swagger Validator 2.1.6 released!-20250117.md)|
 |v2.1.0|20221020|[v2.1.0](./v2.1.0-20221020.md)|
 |swagger-validator 2.1.2 Released!|20221028|[swagger-validator 2.1.2 Released!](./swagger-validator 2.1.2 Released!-20221028.md)|
+|Swagger Validator 2.1.11 released!|20261125|[Swagger Validator 2.1.11 released!](./Swagger Validator 2.1.11 released!-20261125.md)|
 |swagger-validator 2.0.11 Released!|20220922|[swagger-validator 2.0.11 Released!](./swagger-validator 2.0.11 Released!-20220922.md)|
 |swagger-validator 2.1.1 Released!|20221021|[swagger-validator 2.1.1 Released!](./swagger-validator 2.1.1 Released!-20221021.md)|
 |swagger-validator 2.0.13 Released!|20221001|[swagger-validator 2.0.13 Released!](./swagger-validator 2.0.13 Released!-20221001.md)|

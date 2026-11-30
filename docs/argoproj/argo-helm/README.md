@@ -50,6 +50,7 @@
 |argo-workflows-0.45.13|20250430|[argo-workflows-0.45.13](./argo-workflows-0.45.13-20250430.md)|
 |argo-rollouts-2.40.3|20250804|[argo-rollouts-2.40.3](./argo-rollouts-2.40.3-20250804.md)|
 |argo-cd-9.4.15|20260319|[argo-cd-9.4.15](./argo-cd-9.4.15-20260319.md)|
+|argocd-apps-2.0.10|20261124|[argocd-apps-2.0.10](./argocd-apps-2.0.10-20261124.md)|
 |argo-cd-8.2.7|20250809|[argo-cd-8.2.7](./argo-cd-8.2.7-20250809.md)|
 |argo-workflows-0.46.1|20251202|[argo-workflows-0.46.1](./argo-workflows-0.46.1-20251202.md)|
 |argo-workflows-0.45.19|20250620|[argo-workflows-0.45.19](./argo-workflows-0.45.19-20250620.md)|
@@ -100,6 +101,7 @@
 |argo-cd-9.1.0|20251104|[argo-cd-9.1.0](./argo-cd-9.1.0-20251104.md)|
 |argo-events-2.4.16|20250714|[argo-events-2.4.16](./argo-events-2.4.16-20250714.md)|
 |argo-cd-9.4.1|20260205|[argo-cd-9.4.1](./argo-cd-9.4.1-20260205.md)|
+|argo-cd-10.20.0|20261125|[argo-cd-10.20.0](./argo-cd-10.20.0-20261125.md)|
 |argo-workflows-1.0.5|20260320|[argo-workflows-1.0.5](./argo-workflows-1.0.5-20260320.md)|
 |argo-workflows-1.0.10|20260416|[argo-workflows-1.0.10](./argo-workflows-1.0.10-20260416.md)|
 |argo-cd-9.2.3|20251228|[argo-cd-9.2.3](./argo-cd-9.2.3-20251228.md)|
@@ -134,6 +136,7 @@
 |argo-workflows-1.0.8|20260414|[argo-workflows-1.0.8](./argo-workflows-1.0.8-20260414.md)|
 |argo-cd-9.3.4|20260114|[argo-cd-9.3.4](./argo-cd-9.3.4-20260114.md)|
 |argo-workflows-1.0.15|20260610|[argo-workflows-1.0.15](./argo-workflows-1.0.15-20260610.md)|
+|argo-cd-10.18.4|20261124|[argo-cd-10.18.4](./argo-cd-10.18.4-20261124.md)|
 |argo-workflows-1.0.0|20260312|[argo-workflows-1.0.0](./argo-workflows-1.0.0-20260312.md)|
 |argo-cd-8.2.1|20250725|[argo-cd-8.2.1](./argo-cd-8.2.1-20250725.md)|
 |argo-cd-8.6.1|20251013|[argo-cd-8.6.1](./argo-cd-8.6.1-20251013.md)|
@@ -153,6 +156,7 @@
 |argo-workflows-2.0.7|20260918|[argo-workflows-2.0.7](./argo-workflows-2.0.7-20260918.md)|
 |argo-cd-10.8.4|20260909|[argo-cd-10.8.4](./argo-cd-10.8.4-20260909.md)|
 |argo-events-2.4.21|20260318|[argo-events-2.4.21](./argo-events-2.4.21-20260318.md)|
+|argo-cd-10.19.1|20261124|[argo-cd-10.19.1](./argo-cd-10.19.1-20261124.md)|
 |argo-cd-8.5.4|20250922|[argo-cd-8.5.4](./argo-cd-8.5.4-20250922.md)|
 |argo-cd-8.0.6|20250519|[argo-cd-8.0.6](./argo-cd-8.0.6-20250519.md)|
 |argocd-apps-2.0.5|20260515|[argocd-apps-2.0.5](./argocd-apps-2.0.5-20260515.md)|
@@ -246,6 +250,7 @@
 |argo-cd-9.5.13|20260508|[argo-cd-9.5.13](./argo-cd-9.5.13-20260508.md)|
 |argo-cd-9.2.0|20251223|[argo-cd-9.2.0](./argo-cd-9.2.0-20251223.md)|
 |argo-cd-9.3.5|20260123|[argo-cd-9.3.5](./argo-cd-9.3.5-20260123.md)|
+|argo-cd-10.19.0|20261124|[argo-cd-10.19.0](./argo-cd-10.19.0-20261124.md)|
 |argo-cd-9.1.7|20251208|[argo-cd-9.1.7](./argo-cd-9.1.7-20251208.md)|
 |argo-workflows-0.41.8|20240610|[argo-workflows-0.41.8](./argo-workflows-0.41.8-20240610.md)|
 |argo-cd-9.0.6|20251103|[argo-cd-9.0.6](./argo-cd-9.0.6-20251103.md)|
@@ -329,9 +334,11 @@
 |argo-workflows-0.45.2|20241217|[argo-workflows-0.45.2](./argo-workflows-0.45.2-20241217.md)|
 |argo-cd-8.5.9|20251007|[argo-cd-8.5.9](./argo-cd-8.5.9-20251007.md)|
 |argo-cd-8.3.2|20250901|[argo-cd-8.3.2](./argo-cd-8.3.2-20250901.md)|
+|argo-workflows-2.0.19|20261126|[argo-workflows-2.0.19](./argo-workflows-2.0.19-20261126.md)|
 |argo-cd-9.4.5|20260226|[argo-cd-9.4.5](./argo-cd-9.4.5-20260226.md)|
 |argo-cd-9.7.0|20260622|[argo-cd-9.7.0](./argo-cd-9.7.0-20260622.md)|
 |argo-cd-8.0.17|20250610|[argo-cd-8.0.17](./argo-cd-8.0.17-20250610.md)|
+|argocd-apps-2.0.9|20261124|[argocd-apps-2.0.9](./argocd-apps-2.0.9-20261124.md)|
 |argo-workflows-0.47.3|20260202|[argo-workflows-0.47.3](./argo-workflows-0.47.3-20260202.md)|
 |argo-cd-8.5.10|20251008|[argo-cd-8.5.10](./argo-cd-8.5.10-20251008.md)|
 |argo-cd-8.5.0|20250916|[argo-cd-8.5.0](./argo-cd-8.5.0-20250916.md)|
@@ -345,6 +352,7 @@
 |argo-cd-7.8.26|20250415|[argo-cd-7.8.26](./argo-cd-7.8.26-20250415.md)|
 |argo-workflows-0.45.15|20250515|[argo-workflows-0.45.15](./argo-workflows-0.45.15-20250515.md)|
 |argo-cd-10.9.2|20260917|[argo-cd-10.9.2](./argo-cd-10.9.2-20260917.md)|
+|argo-cd-10.18.3|20261123|[argo-cd-10.18.3](./argo-cd-10.18.3-20261123.md)|
 |argo-workflows-1.0.23|20260724|[argo-workflows-1.0.23](./argo-workflows-1.0.23-20260724.md)|
 |argo-events-2.4.15|20250407|[argo-events-2.4.15](./argo-events-2.4.15-20250407.md)|
 |argo-cd-8.3.0|20250814|[argo-cd-8.3.0](./argo-cd-8.3.0-20250814.md)|
