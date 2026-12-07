@@ -113,6 +113,7 @@
 |argo-cd-7.1.2|20240606|[argo-cd-7.1.2](./argo-cd-7.1.2-20240606.md)|
 |argo-workflows-0.47.5|20260311|[argo-workflows-0.47.5](./argo-workflows-0.47.5-20260311.md)|
 |argo-cd-8.3.9|20250916|[argo-cd-8.3.9](./argo-cd-8.3.9-20250916.md)|
+|argo-cd-10.20.3|20261202|[argo-cd-10.20.3](./argo-cd-10.20.3-20261202.md)|
 |argocd-image-updater-0.10.1|20240528|[argocd-image-updater-0.10.1](./argocd-image-updater-0.10.1-20240528.md)|
 |argo-workflows-0.45.20|20250716|[argo-workflows-0.45.20](./argo-workflows-0.45.20-20250716.md)|
 |argocd-image-updater-1.2.2|20260522|[argocd-image-updater-1.2.2](./argocd-image-updater-1.2.2-20260522.md)|
@@ -350,14 +351,18 @@
 |argo-cd-10.15.0|20261107|[argo-cd-10.15.0](./argo-cd-10.15.0-20261107.md)|
 |argo-cd-9.5.14|20260513|[argo-cd-9.5.14](./argo-cd-9.5.14-20260513.md)|
 |argo-cd-7.8.26|20250415|[argo-cd-7.8.26](./argo-cd-7.8.26-20250415.md)|
+|argo-cd-10.20.4|20261202|[argo-cd-10.20.4](./argo-cd-10.20.4-20261202.md)|
 |argo-workflows-0.45.15|20250515|[argo-workflows-0.45.15](./argo-workflows-0.45.15-20250515.md)|
 |argo-cd-10.9.2|20260917|[argo-cd-10.9.2](./argo-cd-10.9.2-20260917.md)|
+|argo-workflows-2.0.20|20261201|[argo-workflows-2.0.20](./argo-workflows-2.0.20-20261201.md)|
 |argo-cd-10.18.3|20261123|[argo-cd-10.18.3](./argo-cd-10.18.3-20261123.md)|
 |argo-workflows-1.0.23|20260724|[argo-workflows-1.0.23](./argo-workflows-1.0.23-20260724.md)|
 |argo-events-2.4.15|20250407|[argo-events-2.4.15](./argo-events-2.4.15-20250407.md)|
+|argo-cd-10.20.1|20261130|[argo-cd-10.20.1](./argo-cd-10.20.1-20261130.md)|
 |argo-cd-8.3.0|20250814|[argo-cd-8.3.0](./argo-cd-8.3.0-20250814.md)|
 |argo-workflows-2.0.9|20261001|[argo-workflows-2.0.9](./argo-workflows-2.0.9-20261001.md)|
 |argo-cd-10.8.0|20260904|[argo-cd-10.8.0](./argo-cd-10.8.0-20260904.md)|
 |argo-events-2.4.27|20260907|[argo-events-2.4.27](./argo-events-2.4.27-20260907.md)|
+|argo-cd-10.20.2|20261130|[argo-cd-10.20.2](./argo-cd-10.20.2-20261130.md)|
 |argo-cd-7.8.25|20250414|[argo-cd-7.8.25](./argo-cd-7.8.25-20250414.md)|
 |argocd-apps-2.0.4|20260112|[argocd-apps-2.0.4](./argocd-apps-2.0.4-20260112.md)|
