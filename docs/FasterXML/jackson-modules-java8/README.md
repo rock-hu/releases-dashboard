@@ -15,6 +15,7 @@
 |jackson-modules-java8-2.15.4|20240216|[jackson-modules-java8-2.15.4](./jackson-modules-java8-2.15.4-20240216.md)|
 |jackson-modules-java8-2.18.1|20241029|[jackson-modules-java8-2.18.1](./jackson-modules-java8-2.18.1-20241029.md)|
 |jackson-modules-java8-2.22.3|20260921|[jackson-modules-java8-2.22.3](./jackson-modules-java8-2.22.3-20260921.md)|
+|jackson-modules-java8-2.21.10|20261213|[jackson-modules-java8-2.21.10](./jackson-modules-java8-2.21.10-20261213.md)|
 |jackson-modules-java8-2.18.11|20260921|[jackson-modules-java8-2.18.11](./jackson-modules-java8-2.18.11-20260921.md)|
 |jackson-modules-java8-2.22.0|20260601|[jackson-modules-java8-2.22.0](./jackson-modules-java8-2.22.0-20260601.md)|
 |jackson-modules-java8-2.18.0|20240927|[jackson-modules-java8-2.18.0](./jackson-modules-java8-2.18.0-20240927.md)|
@@ -27,6 +28,7 @@
 |jackson-modules-java8-2.17.0|20240313|[jackson-modules-java8-2.17.0](./jackson-modules-java8-2.17.0-20240313.md)|
 |jackson-modules-java8-2.19.0-rc2|20250408|[jackson-modules-java8-2.19.0-rc2](./jackson-modules-java8-2.19.0-rc2-20250408.md)|
 |jackson-modules-java8-2.21.5|20260707|[jackson-modules-java8-2.21.5](./jackson-modules-java8-2.21.5-20260707.md)|
+|jackson-modules-java8-2.18.13|20261213|[jackson-modules-java8-2.18.13](./jackson-modules-java8-2.18.13-20261213.md)|
 |jackson-modules-java8-2.18.3|20250301|[jackson-modules-java8-2.18.3](./jackson-modules-java8-2.18.3-20250301.md)|
 |jackson-modules-java8-2.17.3|20241101|[jackson-modules-java8-2.17.3](./jackson-modules-java8-2.17.3-20241101.md)|
 |jackson-modules-java8-2.15.2|20230531|[jackson-modules-java8-2.15.2](./jackson-modules-java8-2.15.2-20230531.md)|
@@ -36,6 +38,7 @@
 |jackson-modules-java8-2.18.6|20260222|[jackson-modules-java8-2.18.6](./jackson-modules-java8-2.18.6-20260222.md)|
 |jackson-modules-java8-2.18.0-rc1|20240830|[jackson-modules-java8-2.18.0-rc1](./jackson-modules-java8-2.18.0-rc1-20240830.md)|
 |jackson-modules-java8-2.21.1|20260223|[jackson-modules-java8-2.21.1](./jackson-modules-java8-2.21.1-20260223.md)|
+|jackson-modules-java8-2.23.1|20261213|[jackson-modules-java8-2.23.1](./jackson-modules-java8-2.23.1-20261213.md)|
 |jackson-modules-java8-2.19.0|20250425|[jackson-modules-java8-2.19.0](./jackson-modules-java8-2.19.0-20250425.md)|
 |jackson-modules-java8-2.21.0|20260118|[jackson-modules-java8-2.21.0](./jackson-modules-java8-2.21.0-20260118.md)|
 |jackson-modules-java8-2.20.0-rc1|20250805|[jackson-modules-java8-2.20.0-rc1](./jackson-modules-java8-2.20.0-rc1-20250805.md)|

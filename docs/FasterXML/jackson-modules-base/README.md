@@ -3,6 +3,7 @@
 
 |version|release date|changes|
 |---|---|---|
+|jackson-modules-base-3.3.1|20261213|[jackson-modules-base-3.3.1](./jackson-modules-base-3.3.1-20261213.md)|
 |jackson-modules-base-3.0.0-rc6|20250719|[jackson-modules-base-3.0.0-rc6](./jackson-modules-base-3.0.0-rc6-20250719.md)|
 |jackson-modules-base-3.0.2|20251107|[jackson-modules-base-3.0.2](./jackson-modules-base-3.0.2-20251107.md)|
 |jackson-modules-base-3.0.0-rc10|20250920|[jackson-modules-base-3.0.0-rc10](./jackson-modules-base-3.0.0-rc10-20250920.md)|
@@ -38,6 +39,7 @@
 |jackson-modules-base-2.22.1|20260707|[jackson-modules-base-2.22.1](./jackson-modules-base-2.22.1-20260707.md)|
 |jackson-modules-base-2.18.12|20261017|[jackson-modules-base-2.18.12](./jackson-modules-base-2.18.12-20261017.md)|
 |jackson-modules-base-2.18.0|20240927|[jackson-modules-base-2.18.0](./jackson-modules-base-2.18.0-20240927.md)|
+|jackson-modules-base-3.1.10|20261213|[jackson-modules-base-3.1.10](./jackson-modules-base-3.1.10-20261213.md)|
 |jackson-modules-base-2.17.2|20240706|[jackson-modules-base-2.17.2](./jackson-modules-base-2.17.2-20240706.md)|
 |jackson-modules-base-3.1.7|20260922|[jackson-modules-base-3.1.7](./jackson-modules-base-3.1.7-20260922.md)|
 |jackson-modules-base-2.19.0-rc2|20250408|[jackson-modules-base-2.19.0-rc2](./jackson-modules-base-2.19.0-rc2-20250408.md)|
@@ -61,8 +63,10 @@
 |jackson-modules-base-2.15.4|20240216|[jackson-modules-base-2.15.4](./jackson-modules-base-2.15.4-20240216.md)|
 |jackson-modules-base-3.0.0-rc9|20250906|[jackson-modules-base-3.0.0-rc9](./jackson-modules-base-3.0.0-rc9-20250906.md)|
 |jackson-modules-base-3.1.2|20260411|[jackson-modules-base-3.1.2](./jackson-modules-base-3.1.2-20260411.md)|
+|jackson-modules-base-2.23.1|20261213|[jackson-modules-base-2.23.1](./jackson-modules-base-2.23.1-20261213.md)|
 |jackson-modules-base-2.21.5|20260707|[jackson-modules-base-2.21.5](./jackson-modules-base-2.21.5-20260707.md)|
 |jackson-modules-base-2.22.4|20261017|[jackson-modules-base-2.22.4](./jackson-modules-base-2.22.4-20261017.md)|
+|jackson-modules-base-2.18.13|20261212|[jackson-modules-base-2.18.13](./jackson-modules-base-2.18.13-20261212.md)|
 |jackson-modules-base-2.16.1|20231224|[jackson-modules-base-2.16.1](./jackson-modules-base-2.16.1-20231224.md)|
 |jackson-modules-base-3.2.2|20260814|[jackson-modules-base-3.2.2](./jackson-modules-base-3.2.2-20260814.md)|
 |jackson-modules-base-3.2.0|20260609|[jackson-modules-base-3.2.0](./jackson-modules-base-3.2.0-20260609.md)|
@@ -82,6 +86,7 @@
 |jackson-modules-base-2.21.8|20261017|[jackson-modules-base-2.21.8](./jackson-modules-base-2.21.8-20261017.md)|
 |jackson-modules-base-3.1.6|20260814|[jackson-modules-base-3.1.6](./jackson-modules-base-3.1.6-20260814.md)|
 |jackson-modules-base-2.16.0|20231116|[jackson-modules-base-2.16.0](./jackson-modules-base-2.16.0-20231116.md)|
+|jackson-modules-base-2.21.10|20261213|[jackson-modules-base-2.21.10](./jackson-modules-base-2.21.10-20261213.md)|
 |jackson-modules-base-2.18.11|20260920|[jackson-modules-base-2.18.11](./jackson-modules-base-2.18.11-20260920.md)|
 |jackson-modules-base-2.21.1|20260223|[jackson-modules-base-2.21.1](./jackson-modules-base-2.21.1-20260223.md)|
 |jackson-modules-base-3.2.4|20261018|[jackson-modules-base-3.2.4](./jackson-modules-base-3.2.4-20261018.md)|

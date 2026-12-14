@@ -3,6 +3,7 @@
 
 |version|release date|changes|
 |---|---|---|
+|jackson-jaxrs-providers-3.1.10|20261213|[jackson-jaxrs-providers-3.1.10](./jackson-jaxrs-providers-3.1.10-20261213.md)|
 |jackson-jaxrs-providers-2.18.0|20240927|[jackson-jaxrs-providers-2.18.0](./jackson-jaxrs-providers-2.18.0-20240927.md)|
 |jackson-jaxrs-providers-2.20.0-rc1|20250805|[jackson-jaxrs-providers-2.20.0-rc1](./jackson-jaxrs-providers-2.20.0-rc1-20250805.md)|
 |jackson-jaxrs-providers-2.15.3|20231013|[jackson-jaxrs-providers-2.15.3](./jackson-jaxrs-providers-2.15.3-20231013.md)|
@@ -25,6 +26,7 @@
 |jackson-jaxrs-providers-3.0.1|20251022|[jackson-jaxrs-providers-3.0.1](./jackson-jaxrs-providers-3.0.1-20251022.md)|
 |jackson-jaxrs-providers-3.1.8|20261018|[jackson-jaxrs-providers-3.1.8](./jackson-jaxrs-providers-3.1.8-20261018.md)|
 |jackson-jaxrs-providers-3.1.4|20260529|[jackson-jaxrs-providers-3.1.4](./jackson-jaxrs-providers-3.1.4-20260529.md)|
+|jackson-jaxrs-providers-2.23.1|20261213|[jackson-jaxrs-providers-2.23.1](./jackson-jaxrs-providers-2.23.1-20261213.md)|
 |jackson-jaxrs-providers-2.16.0-rc1|20231021|[jackson-jaxrs-providers-2.16.0-rc1](./jackson-jaxrs-providers-2.16.0-rc1-20231021.md)|
 |jackson-jaxrs-providers-2.18.10|20260816|[jackson-jaxrs-providers-2.18.10](./jackson-jaxrs-providers-2.18.10-20260816.md)|
 |jackson-jaxrs-providers-2.15.2|20230531|[jackson-jaxrs-providers-2.15.2](./jackson-jaxrs-providers-2.15.2-20230531.md)|
@@ -70,6 +72,7 @@
 |jackson-jaxrs-providers-2.19.0-rc2|20250408|[jackson-jaxrs-providers-2.19.0-rc2](./jackson-jaxrs-providers-2.19.0-rc2-20250408.md)|
 |jackson-jaxrs-providers-3.2.4|20261018|[jackson-jaxrs-providers-3.2.4](./jackson-jaxrs-providers-3.2.4-20261018.md)|
 |jackson-jaxrs-providers-3.0.0-rc5|20250522|[jackson-jaxrs-providers-3.0.0-rc5](./jackson-jaxrs-providers-3.0.0-rc5-20250522.md)|
+|jackson-jaxrs-providers-3.3.1|20261214|[jackson-jaxrs-providers-3.3.1](./jackson-jaxrs-providers-3.3.1-20261214.md)|
 |jackson-jaxrs-providers-2.17.3|20241101|[jackson-jaxrs-providers-2.17.3](./jackson-jaxrs-providers-2.17.3-20241101.md)|
 |jackson-jaxrs-providers-2.21.1|20260223|[jackson-jaxrs-providers-2.21.1](./jackson-jaxrs-providers-2.21.1-20260223.md)|
 |jackson-jaxrs-providers-2.21.4|20260529|[jackson-jaxrs-providers-2.21.4](./jackson-jaxrs-providers-2.21.4-20260529.md)|
@@ -80,8 +83,10 @@
 |jackson-jaxrs-providers-2.22.0|20260601|[jackson-jaxrs-providers-2.22.0](./jackson-jaxrs-providers-2.22.0-20260601.md)|
 |jackson-jaxrs-providers-2.18.11|20260921|[jackson-jaxrs-providers-2.18.11](./jackson-jaxrs-providers-2.18.11-20260921.md)|
 |jackson-jaxrs-providers-2.21.0|20260119|[jackson-jaxrs-providers-2.21.0](./jackson-jaxrs-providers-2.21.0-20260119.md)|
+|jackson-jaxrs-providers-2.18.13|20261213|[jackson-jaxrs-providers-2.18.13](./jackson-jaxrs-providers-2.18.13-20261213.md)|
 |jackson-jaxrs-providers-3.1.7|20260922|[jackson-jaxrs-providers-3.1.7](./jackson-jaxrs-providers-3.1.7-20260922.md)|
 |jackson-jaxrs-providers-3.2.0|20260609|[jackson-jaxrs-providers-3.2.0](./jackson-jaxrs-providers-3.2.0-20260609.md)|
+|jackson-jaxrs-providers-2.21.10|20261213|[jackson-jaxrs-providers-2.21.10](./jackson-jaxrs-providers-2.21.10-20261213.md)|
 |jackson-jaxrs-providers-2.18.7|20260424|[jackson-jaxrs-providers-2.18.7](./jackson-jaxrs-providers-2.18.7-20260424.md)|
 |jackson-jaxrs-providers-3.0.0-rc3|20250414|[jackson-jaxrs-providers-3.0.0-rc3](./jackson-jaxrs-providers-3.0.0-rc3-20250414.md)|
 |jackson-jaxrs-providers-2.18.2|20241128|[jackson-jaxrs-providers-2.18.2](./jackson-jaxrs-providers-2.18.2-20241128.md)|

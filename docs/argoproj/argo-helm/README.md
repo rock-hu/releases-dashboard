@@ -25,8 +25,10 @@
 |argo-cd-8.5.1|20250919|[argo-cd-8.5.1](./argo-cd-8.5.1-20250919.md)|
 |argo-cd-10.16.0|20261108|[argo-cd-10.16.0](./argo-cd-10.16.0-20261108.md)|
 |argo-cd-9.4.2|20260213|[argo-cd-9.4.2](./argo-cd-9.4.2-20260213.md)|
+|argocd-image-updater-1.5.2|20261212|[argocd-image-updater-1.5.2](./argocd-image-updater-1.5.2-20261212.md)|
 |argo-cd-9.1.5|20251130|[argo-cd-9.1.5](./argo-cd-9.1.5-20251130.md)|
 |argo-cd-9.0.4|20251024|[argo-cd-9.0.4](./argo-cd-9.0.4-20251024.md)|
+|argo-events-2.4.29|20261212|[argo-events-2.4.29](./argo-events-2.4.29-20261212.md)|
 |argocd-image-updater-1.2.4|20260626|[argocd-image-updater-1.2.4](./argocd-image-updater-1.2.4-20260626.md)|
 |argo-cd-7.7.9|20241211|[argo-cd-7.7.9](./argo-cd-7.7.9-20241211.md)|
 |argo-events-2.4.9|20241128|[argo-events-2.4.9](./argo-events-2.4.9-20241128.md)|
@@ -50,6 +52,7 @@
 |argo-workflows-0.45.13|20250430|[argo-workflows-0.45.13](./argo-workflows-0.45.13-20250430.md)|
 |argo-rollouts-2.40.3|20250804|[argo-rollouts-2.40.3](./argo-rollouts-2.40.3-20250804.md)|
 |argo-cd-9.4.15|20260319|[argo-cd-9.4.15](./argo-cd-9.4.15-20260319.md)|
+|argo-cd-10.20.9|20261210|[argo-cd-10.20.9](./argo-cd-10.20.9-20261210.md)|
 |argocd-apps-2.0.10|20261124|[argocd-apps-2.0.10](./argocd-apps-2.0.10-20261124.md)|
 |argo-cd-8.2.7|20250809|[argo-cd-8.2.7](./argo-cd-8.2.7-20250809.md)|
 |argo-workflows-0.46.1|20251202|[argo-workflows-0.46.1](./argo-workflows-0.46.1-20251202.md)|
@@ -63,6 +66,7 @@
 |argocd-image-updater-0.10.2|20240614|[argocd-image-updater-0.10.2](./argocd-image-updater-0.10.2-20240614.md)|
 |argocd-image-updater-1.1.1|20260215|[argocd-image-updater-1.1.1](./argocd-image-updater-1.1.1-20260215.md)|
 |argo-cd-7.8.28|20250422|[argo-cd-7.8.28](./argo-cd-7.8.28-20250422.md)|
+|argo-cd-10.20.10|20261214|[argo-cd-10.20.10](./argo-cd-10.20.10-20261214.md)|
 |argo-cd-9.1.2|20251113|[argo-cd-9.1.2](./argo-cd-9.1.2-20251113.md)|
 |argo-cd-8.3.4|20250904|[argo-cd-8.3.4](./argo-cd-8.3.4-20250904.md)|
 |argo-cd-8.3.7|20250912|[argo-cd-8.3.7](./argo-cd-8.3.7-20250912.md)|
@@ -94,6 +98,7 @@
 |argo-events-2.4.26|20260905|[argo-events-2.4.26](./argo-events-2.4.26-20260905.md)|
 |argo-rollouts-2.41.1|20260719|[argo-rollouts-2.41.1](./argo-rollouts-2.41.1-20260719.md)|
 |argo-workflows-1.0.7|20260403|[argo-workflows-1.0.7](./argo-workflows-1.0.7-20260403.md)|
+|argo-cd-10.20.8|20261210|[argo-cd-10.20.8](./argo-cd-10.20.8-20261210.md)|
 |argo-cd-7.1.3|20240609|[argo-cd-7.1.3](./argo-cd-7.1.3-20240609.md)|
 |argo-cd-8.0.0|20250506|[argo-cd-8.0.0](./argo-cd-8.0.0-20250506.md)|
 |argo-cd-9.5.11|20260501|[argo-cd-9.5.11](./argo-cd-9.5.11-20260501.md)|
@@ -170,6 +175,7 @@
 |argo-cd-10.4.1|20260828|[argo-cd-10.4.1](./argo-cd-10.4.1-20260828.md)|
 |argo-workflows-0.45.26|20250918|[argo-workflows-0.45.26](./argo-workflows-0.45.26-20250918.md)|
 |argo-rollouts-2.39.6|20250607|[argo-rollouts-2.39.6](./argo-rollouts-2.39.6-20250607.md)|
+|argo-rollouts-2.44.1|20261214|[argo-rollouts-2.44.1](./argo-rollouts-2.44.1-20261214.md)|
 |argo-cd-9.0.2|20251020|[argo-cd-9.0.2](./argo-cd-9.0.2-20251020.md)|
 |argo-cd-9.1.6|20251204|[argo-cd-9.1.6](./argo-cd-9.1.6-20251204.md)|
 |argo-workflows-2.0.11|20261003|[argo-workflows-2.0.11](./argo-workflows-2.0.11-20261003.md)|
@@ -217,6 +223,7 @@
 |argo-cd-10.3.3|20260813|[argo-cd-10.3.3](./argo-cd-10.3.3-20260813.md)|
 |argo-events-2.4.24|20260731|[argo-events-2.4.24](./argo-events-2.4.24-20260731.md)|
 |argo-workflows-0.45.24|20250911|[argo-workflows-0.45.24](./argo-workflows-0.45.24-20250911.md)|
+|argocd-image-updater-1.5.3|20261214|[argocd-image-updater-1.5.3](./argocd-image-updater-1.5.3-20261214.md)|
 |argo-cd-10.4.2|20260829|[argo-cd-10.4.2](./argo-cd-10.4.2-20260829.md)|
 |argo-cd-9.4.4|20260222|[argo-cd-9.4.4](./argo-cd-9.4.4-20260222.md)|
 |argocd-apps-2.0.8|20261109|[argocd-apps-2.0.8](./argocd-apps-2.0.8-20261109.md)|
@@ -256,8 +263,10 @@
 |argo-workflows-0.41.8|20240610|[argo-workflows-0.41.8](./argo-workflows-0.41.8-20240610.md)|
 |argo-cd-9.0.6|20251103|[argo-cd-9.0.6](./argo-cd-9.0.6-20251103.md)|
 |argo-cd-8.0.11|20250528|[argo-cd-8.0.11](./argo-cd-8.0.11-20250528.md)|
+|argo-rollouts-2.44.0|20261212|[argo-rollouts-2.44.0](./argo-rollouts-2.44.0-20261212.md)|
 |argo-cd-8.0.9|20250522|[argo-cd-8.0.9](./argo-cd-8.0.9-20250522.md)|
 |argo-cd-10.2.3|20260804|[argo-cd-10.2.3](./argo-cd-10.2.3-20260804.md)|
+|argo-workflows-2.0.22|20261214|[argo-workflows-2.0.22](./argo-workflows-2.0.22-20261214.md)|
 |argo-rollouts-2.40.2|20250724|[argo-rollouts-2.40.2](./argo-rollouts-2.40.2-20250724.md)|
 |argo-cd-9.5.7|20260428|[argo-cd-9.5.7](./argo-cd-9.5.7-20260428.md)|
 |argo-cd-7.7.10|20241212|[argo-cd-7.7.10](./argo-cd-7.7.10-20241212.md)|
@@ -305,6 +314,7 @@
 |argocd-image-updater-1.0.0|20251111|[argocd-image-updater-1.0.0](./argocd-image-updater-1.0.0-20251111.md)|
 |argo-cd-9.5.1|20260416|[argo-cd-9.5.1](./argo-cd-9.5.1-20260416.md)|
 |argo-cd-10.1.4|20260716|[argo-cd-10.1.4](./argo-cd-10.1.4-20260716.md)|
+|argo-cd-10.20.11|20261214|[argo-cd-10.20.11](./argo-cd-10.20.11-20261214.md)|
 |argocd-image-updater-1.2.3|20260626|[argocd-image-updater-1.2.3](./argocd-image-updater-1.2.3-20260626.md)|
 |argo-cd-10.2.0|20260723|[argo-cd-10.2.0](./argo-cd-10.2.0-20260723.md)|
 |argo-cd-7.7.6|20241128|[argo-cd-7.7.6](./argo-cd-7.7.6-20241128.md)|

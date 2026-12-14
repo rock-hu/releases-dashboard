@@ -5,6 +5,9 @@
 |---|---|---|
 |jackson-datatypes-misc-parent-2.21.9|20261124|[jackson-datatypes-misc-parent-2.21.9](./jackson-datatypes-misc-parent-2.21.9-20261124.md)|
 |jackson-datatypes-misc-parent-2.21.1|20260223|[jackson-datatypes-misc-parent-2.21.1](./jackson-datatypes-misc-parent-2.21.1-20260223.md)|
+|jackson-datatypes-misc-parent-3.1.10|20261213|[jackson-datatypes-misc-parent-3.1.10](./jackson-datatypes-misc-parent-3.1.10-20261213.md)|
+|jackson-datatypes-misc-parent-3.3.1|20261213|[jackson-datatypes-misc-parent-3.3.1](./jackson-datatypes-misc-parent-3.3.1-20261213.md)|
+|jackson-datatypes-misc-parent-2.21.10|20261213|[jackson-datatypes-misc-parent-2.21.10](./jackson-datatypes-misc-parent-2.21.10-20261213.md)|
 |jackson-datatypes-misc-parent-2.22.2|20260816|[jackson-datatypes-misc-parent-2.22.2](./jackson-datatypes-misc-parent-2.22.2-20260816.md)|
 |jackson-datatypes-misc-parent-3.2.4|20261018|[jackson-datatypes-misc-parent-3.2.4](./jackson-datatypes-misc-parent-3.2.4-20261018.md)|
 |jackson-datatypes-misc-parent-2.18.0-rc1|20240830|[jackson-datatypes-misc-parent-2.18.0-rc1](./jackson-datatypes-misc-parent-2.18.0-rc1-20240830.md)|
@@ -30,6 +33,7 @@
 |jackson-datatypes-misc-parent-3.1.0-rc1|20260128|[jackson-datatypes-misc-parent-3.1.0-rc1](./jackson-datatypes-misc-parent-3.1.0-rc1-20260128.md)|
 |jackson-datatypes-misc-parent-3.1.6|20260814|[jackson-datatypes-misc-parent-3.1.6](./jackson-datatypes-misc-parent-3.1.6-20260814.md)|
 |jackson-datatypes-misc-parent-2.18.9|20260708|[jackson-datatypes-misc-parent-2.18.9](./jackson-datatypes-misc-parent-2.18.9-20260708.md)|
+|jackson-datatypes-misc-parent-2.23.1|20261213|[jackson-datatypes-misc-parent-2.23.1](./jackson-datatypes-misc-parent-2.23.1-20261213.md)|
 |jackson-datatypes-misc-parent-2.18.2|20241128|[jackson-datatypes-misc-parent-2.18.2](./jackson-datatypes-misc-parent-2.18.2-20241128.md)|
 |jackson-datatypes-misc-parent-2.16.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…|20231021|[jackson-datatypes-misc-parent-2.16.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…](./jackson-datatypes-misc-parent-2.16.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…-20231021.md)|
 |jackson-datatypes-misc-parent-2.17.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…|20240227|[jackson-datatypes-misc-parent-2.17.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…](./jackson-datatypes-misc-parent-2.17.0-rc1: [maven-release-plugin] copy for tag jackson-datatypes-misc-parent-2.1…-20240227.md)|
@@ -66,6 +70,7 @@
 |jackson-datatypes-misc-parent-3.0.0-rc9|20250906|[jackson-datatypes-misc-parent-3.0.0-rc9](./jackson-datatypes-misc-parent-3.0.0-rc9-20250906.md)|
 |jackson-datatypes-misc-parent-2.19.0|20250425|[jackson-datatypes-misc-parent-2.19.0](./jackson-datatypes-misc-parent-2.19.0-20250425.md)|
 |jackson-datatypes-misc-parent-2.16.1|20231224|[jackson-datatypes-misc-parent-2.16.1](./jackson-datatypes-misc-parent-2.16.1-20231224.md)|
+|jackson-datatypes-misc-parent-2.18.13|20261213|[jackson-datatypes-misc-parent-2.18.13](./jackson-datatypes-misc-parent-2.18.13-20261213.md)|
 |jackson-datatypes-misc-parent-3.1.1|20260327|[jackson-datatypes-misc-parent-3.1.1](./jackson-datatypes-misc-parent-3.1.1-20260327.md)|
 |jackson-datatypes-misc-parent-2.21.5|20260707|[jackson-datatypes-misc-parent-2.21.5](./jackson-datatypes-misc-parent-2.21.5-20260707.md)|
 |jackson-datatypes-misc-parent-3.0.0-rc10|20250920|[jackson-datatypes-misc-parent-3.0.0-rc10](./jackson-datatypes-misc-parent-3.0.0-rc10-20250920.md)|

@@ -9,6 +9,7 @@
 |jackson-datatype-joda-3.1.8|20261018|[jackson-datatype-joda-3.1.8](./jackson-datatype-joda-3.1.8-20261018.md)|
 |jackson-datatype-joda-2.18.9|20260708|[jackson-datatype-joda-2.18.9](./jackson-datatype-joda-2.18.9-20260708.md)|
 |jackson-datatype-joda-2.22.0|20260601|[jackson-datatype-joda-2.22.0](./jackson-datatype-joda-2.22.0-20260601.md)|
+|jackson-datatype-joda-2.23.1|20261213|[jackson-datatype-joda-2.23.1](./jackson-datatype-joda-2.23.1-20261213.md)|
 |jackson-datatype-joda-2.18.6|20260223|[jackson-datatype-joda-2.18.6](./jackson-datatype-joda-2.18.6-20260223.md)|
 |jackson-datatype-joda-2.19.0|20250425|[jackson-datatype-joda-2.19.0](./jackson-datatype-joda-2.19.0-20250425.md)|
 |jackson-datatype-joda-2.18.3|20250301|[jackson-datatype-joda-2.18.3](./jackson-datatype-joda-2.18.3-20250301.md)|
@@ -43,6 +44,7 @@
 |jackson-datatype-joda-2.21.1|20260223|[jackson-datatype-joda-2.21.1](./jackson-datatype-joda-2.21.1-20260223.md)|
 |jackson-datatype-joda-3.0.0-rc2|20250328|[jackson-datatype-joda-3.0.0-rc2](./jackson-datatype-joda-3.0.0-rc2-20250328.md)|
 |jackson-datatype-joda-3.1.6|20260814|[jackson-datatype-joda-3.1.6](./jackson-datatype-joda-3.1.6-20260814.md)|
+|jackson-datatype-joda-2.18.13|20261213|[jackson-datatype-joda-2.18.13](./jackson-datatype-joda-2.18.13-20261213.md)|
 |jackson-datatype-joda-3.3.0|20261108|[jackson-datatype-joda-3.3.0](./jackson-datatype-joda-3.3.0-20261108.md)|
 |jackson-datatype-joda-2.17.0|20240313|[jackson-datatype-joda-2.17.0](./jackson-datatype-joda-2.17.0-20240313.md)|
 |jackson-datatype-joda-2.19.4|20251030|[jackson-datatype-joda-2.19.4](./jackson-datatype-joda-2.19.4-20251030.md)|
@@ -50,6 +52,8 @@
 |jackson-datatype-joda-2.18.7|20260424|[jackson-datatype-joda-2.18.7](./jackson-datatype-joda-2.18.7-20260424.md)|
 |jackson-datatype-joda-3.1.7|20260922|[jackson-datatype-joda-3.1.7](./jackson-datatype-joda-3.1.7-20260922.md)|
 |jackson-datatype-joda-3.1.2|20260411|[jackson-datatype-joda-3.1.2](./jackson-datatype-joda-3.1.2-20260411.md)|
+|jackson-datatype-joda-3.3.1|20261213|[jackson-datatype-joda-3.3.1](./jackson-datatype-joda-3.3.1-20261213.md)|
+|jackson-datatype-joda-2.21.10|20261213|[jackson-datatype-joda-2.21.10](./jackson-datatype-joda-2.21.10-20261213.md)|
 |jackson-datatype-joda-2.18.0-rc1|20240831|[jackson-datatype-joda-2.18.0-rc1](./jackson-datatype-joda-2.18.0-rc1-20240831.md)|
 |jackson-datatype-joda-2.22.2|20260816|[jackson-datatype-joda-2.22.2](./jackson-datatype-joda-2.22.2-20260816.md)|
 |jackson-datatype-joda-3.0.0-rc8|20250813|[jackson-datatype-joda-3.0.0-rc8](./jackson-datatype-joda-3.0.0-rc8-20250813.md)|
@@ -57,6 +61,7 @@
 |jackson-datatype-joda-3.0.1|20251022|[jackson-datatype-joda-3.0.1](./jackson-datatype-joda-3.0.1-20251022.md)|
 |jackson-datatype-joda-2.18.11|20260921|[jackson-datatype-joda-2.18.11](./jackson-datatype-joda-2.18.11-20260921.md)|
 |jackson-datatype-joda-3.2.0|20260609|[jackson-datatype-joda-3.2.0](./jackson-datatype-joda-3.2.0-20260609.md)|
+|jackson-datatype-joda-3.1.10|20261213|[jackson-datatype-joda-3.1.10](./jackson-datatype-joda-3.1.10-20261213.md)|
 |jackson-datatype-joda-2.21.6|20260815|[jackson-datatype-joda-2.21.6](./jackson-datatype-joda-2.21.6-20260815.md)|
 |jackson-datatype-joda-3.0.0-rc1|20250308|[jackson-datatype-joda-3.0.0-rc1](./jackson-datatype-joda-3.0.0-rc1-20250308.md)|
 |jackson-datatype-joda-2.21.3|20260428|[jackson-datatype-joda-2.21.3](./jackson-datatype-joda-2.21.3-20260428.md)|

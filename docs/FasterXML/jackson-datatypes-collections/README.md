@@ -10,9 +10,11 @@
 |jackson-datatypes-collections-2.21.7|20260921|[jackson-datatypes-collections-2.21.7](./jackson-datatypes-collections-2.21.7-20260921.md)|
 |jackson-datatypes-collections-2.21.4|20260529|[jackson-datatypes-collections-2.21.4](./jackson-datatypes-collections-2.21.4-20260529.md)|
 |jackson-datatypes-collections-2.21.0|20260119|[jackson-datatypes-collections-2.21.0](./jackson-datatypes-collections-2.21.0-20260119.md)|
+|jackson-datatypes-collections-2.23.1|20261213|[jackson-datatypes-collections-2.23.1](./jackson-datatypes-collections-2.23.1-20261213.md)|
 |jackson-datatypes-collections-2.20.2|20260119|[jackson-datatypes-collections-2.20.2](./jackson-datatypes-collections-2.20.2-20260119.md)|
 |jackson-datatypes-collections-2.20.0|20250828|[jackson-datatypes-collections-2.20.0](./jackson-datatypes-collections-2.20.0-20250828.md)|
 |jackson-datatypes-collections-3.1.3|20260501|[jackson-datatypes-collections-3.1.3](./jackson-datatypes-collections-3.1.3-20260501.md)|
+|jackson-datatypes-collections-2.18.13|20261213|[jackson-datatypes-collections-2.18.13](./jackson-datatypes-collections-2.18.13-20261213.md)|
 |jackson-datatypes-collections-3.1.1|20260327|[jackson-datatypes-collections-3.1.1](./jackson-datatypes-collections-3.1.1-20260327.md)|
 |jackson-datatypes-collections-2.23.0|20261108|[jackson-datatypes-collections-2.23.0](./jackson-datatypes-collections-2.23.0-20261108.md)|
 |jackson-datatypes-collections-3.2.2|20260814|[jackson-datatypes-collections-3.2.2](./jackson-datatypes-collections-3.2.2-20260814.md)|
@@ -20,6 +22,7 @@
 |jackson-datatypes-collections-3.0.0-rc10|20250920|[jackson-datatypes-collections-3.0.0-rc10](./jackson-datatypes-collections-3.0.0-rc10-20250920.md)|
 |jackson-datatypes-collections-2.20.1|20251031|[jackson-datatypes-collections-2.20.1](./jackson-datatypes-collections-2.20.1-20251031.md)|
 |jackson-datatypes-collections-2.21.2|20260320|[jackson-datatypes-collections-2.21.2](./jackson-datatypes-collections-2.21.2-20260320.md)|
+|jackson-datatypes-collections-3.1.10|20261213|[jackson-datatypes-collections-3.1.10](./jackson-datatypes-collections-3.1.10-20261213.md)|
 |jackson-datatypes-collections-2.15.2|20230531|[jackson-datatypes-collections-2.15.2](./jackson-datatypes-collections-2.15.2-20230531.md)|
 |jackson-datatypes-collections-3.1.8|20261018|[jackson-datatypes-collections-3.1.8](./jackson-datatypes-collections-3.1.8-20261018.md)|
 |jackson-datatypes-collections-3.0.3|20251128|[jackson-datatypes-collections-3.0.3](./jackson-datatypes-collections-3.0.3-20251128.md)|
@@ -31,6 +34,7 @@
 |jackson-datatypes-collections-3.2.4|20261018|[jackson-datatypes-collections-3.2.4](./jackson-datatypes-collections-3.2.4-20261018.md)|
 |jackson-datatypes-collections-2.21.1|20260223|[jackson-datatypes-collections-2.21.1](./jackson-datatypes-collections-2.21.1-20260223.md)|
 |jackson-datatypes-collections-2.19.3|20251029|[jackson-datatypes-collections-2.19.3](./jackson-datatypes-collections-2.19.3-20251029.md)|
+|jackson-datatypes-collections-2.21.10|20261213|[jackson-datatypes-collections-2.21.10](./jackson-datatypes-collections-2.21.10-20261213.md)|
 |jackson-datatypes-collections-2.19.0|20250425|[jackson-datatypes-collections-2.19.0](./jackson-datatypes-collections-2.19.0-20250425.md)|
 |jackson-datatypes-collections-2.15.4|20240216|[jackson-datatypes-collections-2.15.4](./jackson-datatypes-collections-2.15.4-20240216.md)|
 |jackson-datatypes-collections-2.17.0|20240313|[jackson-datatypes-collections-2.17.0](./jackson-datatypes-collections-2.17.0-20240313.md)|
@@ -82,6 +86,7 @@
 |jackson-datatypes-collections-3.1.9|20261124|[jackson-datatypes-collections-3.1.9](./jackson-datatypes-collections-3.1.9-20261124.md)|
 |jackson-datatypes-collections-2.22.2|20260816|[jackson-datatypes-collections-2.22.2](./jackson-datatypes-collections-2.22.2-20260816.md)|
 |jackson-datatypes-collections-3.0.0-rc3|20250414|[jackson-datatypes-collections-3.0.0-rc3](./jackson-datatypes-collections-3.0.0-rc3-20250414.md)|
+|jackson-datatypes-collections-3.3.1|20261213|[jackson-datatypes-collections-3.3.1](./jackson-datatypes-collections-3.3.1-20261213.md)|
 |jackson-datatypes-collections-2.18.8|20260529|[jackson-datatypes-collections-2.18.8](./jackson-datatypes-collections-2.18.8-20260529.md)|
 |jackson-datatypes-collections-2.16.1|20231224|[jackson-datatypes-collections-2.16.1](./jackson-datatypes-collections-2.16.1-20231224.md)|
 |jackson-datatypes-collections-2.18.0|20240927|[jackson-datatypes-collections-2.18.0](./jackson-datatypes-collections-2.18.0-20240927.md)|

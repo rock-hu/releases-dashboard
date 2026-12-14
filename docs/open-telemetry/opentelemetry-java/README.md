@@ -16,6 +16,7 @@
 |Version 1.34.0|20240106|[Version 1.34.0](./Version 1.34.0-20240106.md)|
 |Version 1.43.0|20241012|[Version 1.43.0](./Version 1.43.0-20241012.md)|
 |Version 1.63.0|20260605|[Version 1.63.0](./Version 1.63.0-20260605.md)|
+|Version 1.69.0|20261211|[Version 1.69.0](./Version 1.69.0-20261211.md)|
 |Version 1.35.0|20240210|[Version 1.35.0](./Version 1.35.0-20240210.md)|
 |Version 1.64.0|20260710|[Version 1.64.0](./Version 1.64.0-20260710.md)|
 |Version 1.50.0|20250509|[Version 1.50.0](./Version 1.50.0-20250509.md)|

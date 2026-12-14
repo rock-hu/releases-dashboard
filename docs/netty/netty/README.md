@@ -27,11 +27,13 @@
 |netty-4.1.117.Final|20250114|[netty-4.1.117.Final](./netty-4.1.117.Final-20250114.md)|
 |netty-4.2.7.Final|20251014|[netty-4.2.7.Final](./netty-4.2.7.Final-20251014.md)|
 |netty-4.2.8.Final|20251211|[netty-4.2.8.Final](./netty-4.2.8.Final-20251211.md)|
+|netty-4.2.22.Final|20261208|[netty-4.2.22.Final](./netty-4.2.22.Final-20261208.md)|
 |netty-4.2.19.Final|20261006|[netty-4.2.19.Final](./netty-4.2.19.Final-20261006.md)|
 |netty-4.2.0.Alpha4|20240905|[netty-4.2.0.Alpha4](./netty-4.2.0.Alpha4-20240905.md)|
 |netty-4.1.133.Final|20260505|[netty-4.1.133.Final](./netty-4.1.133.Final-20260505.md)|
 |netty-4.2.0.Beta1|20241104|[netty-4.2.0.Beta1](./netty-4.2.0.Beta1-20241104.md)|
 |netty-4.2.11.Final|20260324|[netty-4.2.11.Final](./netty-4.2.11.Final-20260324.md)|
+|netty-4.1.142.Final|20261208|[netty-4.1.142.Final](./netty-4.1.142.Final-20261208.md)|
 |netty-4.1.135.Final|20260608|[netty-4.1.135.Final](./netty-4.1.135.Final-20260608.md)|
 |netty-4.1.128.Final|20251014|[netty-4.1.128.Final](./netty-4.1.128.Final-20251014.md)|
 |netty-4.1.118.Final|20250210|[netty-4.1.118.Final](./netty-4.1.118.Final-20250210.md)|
